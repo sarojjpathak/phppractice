@@ -1,0 +1,1 @@
+file handling is the process of opening reading writing and modifying the file contents using php
