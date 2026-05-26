@@ -1,0 +1,3 @@
+HEY Saroj ERROR occur on line [2] Undefined variable $v C:\xampp\htdocs\phplearn\errorhandler.php<br>HEY Saroj ERROR occur on line [2] Undefined variable $c C:\xampp\htdocs\phplearn\errorhandler.php<br>HEY Saroj ERROR occur on file on6  line [2] Undefined variable $v C:\xampp\htdocs\phplearn\errorhandler.php<br>HEY Saroj ERROR occur on file on7  line [2] Undefined variable $c C:\xampp\htdocs\phplearn\errorhandler.php<br>
+HEY Saroj ERROR occur on file on 6  line [2] Undefined variable $v C:\xampp\htdocs\phplearn\errorhandler.php<br>
+HEY Saroj ERROR occur on file on 7  line [2] Undefined variable $c C:\xampp\htdocs\phplearn\errorhandler.php<br>
